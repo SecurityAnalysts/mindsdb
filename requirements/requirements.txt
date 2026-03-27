@@ -22,7 +22,7 @@ pydantic >= 2.7.0
 mindsdb-evaluator >= 0.0.7, < 0.1.0
 checksumdir >= 1.2.0
 duckdb == 0.9.1
-requests == 2.32.3
+requests == 2.33.0
 pydateinfer==0.3.0
 dataprep_ml==24.5.1.2
 dill == 0.3.6
@@ -38,7 +38,7 @@ hierarchicalforecast~=0.4.0
 google-auth-oauthlib
 msal
 langchain==0.1.11
-langchain-core==0.1.46
+langchain-core==1.2.22
 langchain-community==0.0.27
 langchain-openai==0.1.6
 langchain-text_splitters==0.0.1
